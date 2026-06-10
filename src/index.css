@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap");
+
+@import "tailwindcss";
+* {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+body {
+  background:
+    radial-gradient(circle at 5% 0%, #fcefd9 0%, transparent 35%),
+    radial-gradient(circle at 85% 20%, #d9f3ec 0%, transparent 30%),
+    linear-gradient(180deg, #f8fafc 0%, #eef4f3 100%);
+  min-height: 100vh;
+  color: #1f2b2a;
+}
+
+::selection {
+  background: #2f6f61;
+  color: #ffffff;
+}
+
+@theme {
+  --color-primary: #2f6f61;
+}
